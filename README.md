@@ -9,13 +9,13 @@ Développeur d'application React
 -------------------------
 
 
-J'apprends la programmation depuis bientôt 2 ans après une reconversion professionnelle. 
-Actuellement, je perfectionne mes connaissances en React et Node.js grâce à OpenClassRooms, que je suis depuis chez moi, près de Paris. 
+J'apprends la programmation depuis bientôt 3 ans après une reconversion professionnelle. 
+Depuis ma formation OpenClassRooms, je perfectionne mes connaissances en typescript et Next.js  dans un projet personnel de gestion et création de QRcode. 
 J'ai hâte de rejoindre une équipe de développeurs seniors pour collaborer sur de nouveaux projets.
 
 
 *   🌍  Je suis situé à Orly (94)
-*   🖥️  Mon futur portfolio: [jimmydef.net](http://jimmydef.net)
+*   🖥️  Mon futur portfolio: [jimmydef.net]()
 *   ✉️  Vous pouvez me contacter: [jimmydef@outlook.fr](mailto:jimmydef@outlook.fr)
 *   🚀  Mon projet perso actuel: [QR-Plans](https://github.com/JimmyDef/Projet-QRPlans)
 
