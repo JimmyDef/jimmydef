@@ -1,28 +1,34 @@
-<p align="left">
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="NextJs" /></a><a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="36" height="36" alt="Redux" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored.svg" width="36" height="36" alt="Amazon Web Services" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
-                    </p>
+# Jimmy Defains
 
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)Je m'appelle Jimmy Defains
-=====================================================================================================================================
+**Product Builder full-stack.** Je pars d'un problème de terrain et je livre l'outil qui le règle, en ligne et utilisable.
 
-Développeur d'application React
--------------------------
+Depuis juin 2024, j'ai conçu et construit seul trois produits, avec Claude Code comme binôme de développement. Je les fais tourner au quotidien.
 
+| Produit | Ce qu'il fait |
+| --- | --- |
+| [OuvrageQR](https://ouvrageqr.fr) | Des QR codes pour les chantiers : plans et documents à jour, registres horodatés (pointage, permis de travail, réception de livraison) |
+| [BuildQR](https://buildqr.app) | La même plateforme, en anglais et en espagnol |
+| [PinQR](https://pinqr.app) | Des QR codes modifiables après impression, pour tous les usages |
 
-J'apprends la programmation depuis bientôt 3 ans après une reconversion professionnelle. 
-Depuis ma formation OpenClassRooms, je perfectionne mes connaissances en typescript et Next.js  dans un projet personnel de gestion et création de QRcode. 
-J'ai hâte de rejoindre une équipe de développeurs seniors pour collaborer sur de nouveaux projets.
+### Ce que ça m'a fait construire
 
+- **Une base de code pour trois produits**, avec une base de données, une marque et des langues propres à chacun
+- **La facturation par abonnement avec Stripe** : essais gratuits, paiements échoués, changements de formule
+- **Des registres horodatés par le serveur**, exportables, avec contrôle de la position sur le chantier
+- **Des tests automatisés** (Jest, Playwright) et un suivi des erreurs en production
 
-*   🌍  Je suis situé à Orly (94)
-*   🖥️  Mon futur portfolio: [jimmydef.net]()
-*   ✉️  Vous pouvez me contacter: [jimmydef@outlook.fr](mailto:jimmydef@outlook.fr)
-*   🚀  Mon projet perso actuel: [QR-Plans](https://github.com/JimmyDef/Projet-QRPlans)
+Le code de ces produits est privé.
 
+### Outils
 
+Next.js · React · TypeScript · PostgreSQL · Prisma · Stripe · Redis · Amazon S3 · Vercel · Claude Code
 
+### Formation
 
+Deux titres professionnels OpenClassrooms en développement (RNCP niveaux 5 et 6)
 
-                 
-                  
-             
+### Me joindre
+
+Ouvert à des missions et à un poste, surtout à distance, depuis Orly (94).
+
+[LinkedIn](https://www.linkedin.com/in/jimmy-defains/) · [jimmydef@outlook.fr](mailto:jimmydef@outlook.fr)
